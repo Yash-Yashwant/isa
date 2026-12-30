@@ -1,10 +1,20 @@
 class Solution:
     def isSubsequence(self, s: str, t: str) -> bool:
-        i = 0
-        j = 0
-        while i < len(s) and j < len(t):
-            if s[i] == t[j]:
-                i += 1
-            j += 1
+        j=0
+        i=0
+        while j<=len(t)-1 and i <=len(s)-1:
+            if t[j]==s[i]:
+                i+=1
 
-        return i == len(s)
+            j+=1
+
+        return i==len(s) 
+            
+
+
+
+
+
+
+       
+            
